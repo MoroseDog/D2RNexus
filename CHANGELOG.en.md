@@ -4,6 +4,20 @@
 
 The newest version is at the top. Download from [Releases](https://github.com/MoroseDog/D2RNexus/releases).
 
+## v0.8.3 (2026-12-30)
+
+**Added**
+
+- **Restart a game that has stopped responding.** Right-click an account in the mini window and choose "Restart this game"; it asks once, then closes the game and opens it again. In the main window, "Launch selected" and the "Launch" button on a row now do the same for a game that has frozen, and still skip the ones that are fine. To avoid closing the wrong game, it has to go without responding for more than ten seconds in a row, and a game opened less than a minute ago is left alone.
+
+**Fixed**
+
+- **On some computers multi-launch could not be unlocked, and the second game would only open after closing the marker by hand with System Informer.** On those computers Microsoft's tool finds the marker but cannot close it. When that happens, Nexus now closes it itself: it checks the name once more first, and closes only that one. Microsoft's tool is still what is used normally. If you have had this problem and it is still there after updating, please let me know.
+
+**Other**
+
+- "Close this game" in the mini window's right-click menu is grayed out when the game isn't open.
+
 ## v0.8.2 (2026-11-24)
 
 **Fixed**
